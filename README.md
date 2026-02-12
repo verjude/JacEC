@@ -1,6 +1,7 @@
 # JacEC  
 Veronica Jude  
 UMID: 50315233  
+Jac version 0.9.14  
 
 ## Description  
 The feature I added is a UI toggle button that basically when clicked on, switches the app UI between dark and light mode.     
